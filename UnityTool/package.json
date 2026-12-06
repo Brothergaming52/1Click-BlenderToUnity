@@ -1,0 +1,14 @@
+{
+  "name": "com.oneclick.unity-material-importer",
+  "version": "1.0.0",
+  "displayName": "1Click Unity Material Importer",
+  "description": "One-click workflow to import Blender-exported PBR textures, wire them into a URP Lit material, and place the model in the active scene.",
+  "unity": "6000.0",
+  "unityRelease": "0f1",
+  "author": {
+    "name": "1Click"
+  },
+  "keywords": ["material", "texture", "PBR", "URP", "importer", "blender"],
+  "category": "Editor Tools",
+  "type": "tool"
+}

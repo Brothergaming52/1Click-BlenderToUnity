@@ -1,0 +1,170 @@
+{
+  "material": "Procedural Mud with water",
+  "materials": [
+    "Procedural Mud with water"
+  ],
+  "object": "Sphere",
+  "parent_name": "SphereMaterials",
+  "position": [
+    -0.0,
+    0.0,
+    -0.0
+  ],
+  "rotation_euler": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "fbx": "Sphere.fbx",
+  "blender": "5.1.2",
+  "export_mode": "bake_down",
+  "alpha_mode": "opaque",
+  "channels_found": [
+    "Albedo",
+    "Metallic",
+    "Roughness",
+    "Normal",
+    "Occlusion",
+    "Height"
+  ],
+  "unity_textures": [
+    "Procedural_Mud_with_water_Albedo.png",
+    "Procedural_Mud_with_water_Normal.png",
+    "Procedural_Mud_with_water_Height.png",
+    "Procedural_Mud_with_water_Occlusion.png",
+    "Procedural_Mud_with_water_MetallicSmoothness.png"
+  ],
+  "mask_map": "",
+  "masks": [],
+  "mask_mode": "layered",
+  "orthogonal_channels": {
+    "albedo": 1,
+    "normal": 1,
+    "smoothness": 1,
+    "metallic": 1
+  },
+  "height_blend": false,
+  "triplanar": false,
+  "triplanar_blend": 0.25,
+  "slope_mask": false,
+  "vertex_color_mask": false,
+  "has_clearcoat": false,
+  "coat_map": "",
+  "coat_mask": 0.0,
+  "coat_smoothness": 0.9700000006705523,
+  "detail_albedo": "",
+  "detail_normal": "",
+  "detail_scale": 1.0,
+  "has_uv_animation": false,
+  "uv_pan_speed": [
+    0.0,
+    0.0
+  ],
+  "normal2_pan_speed": [
+    0.0,
+    0.0
+  ],
+  "normal2_uv_scale": [
+    1.0,
+    1.0
+  ],
+  "has_depth_intersection": false,
+  "intersection_distance": 0.5,
+  "flipbook_grid": [],
+  "flipbook_fps": 12.0,
+  "needs_shader_graph": true,
+  "udim_mode": "",
+  "udim_tiles": [],
+  "layers": [],
+  "material_details": [
+    {
+      "name": "Procedural Mud with water",
+      "safe_name": "Procedural_Mud_with_water",
+      "alpha_mode": "opaque",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mask_map": "",
+      "masks": [],
+      "mask_mode": "layered",
+      "orthogonal_channels": {
+        "albedo": 1,
+        "normal": 1,
+        "smoothness": 1,
+        "metallic": 1
+      },
+      "height_blend": false,
+      "triplanar": false,
+      "triplanar_blend": 0.25,
+      "slope_mask": false,
+      "vertex_color_mask": false,
+      "has_clearcoat": false,
+      "coat_map": "",
+      "coat_mask": 0.0,
+      "coat_smoothness": 0.9700000006705523,
+      "detail_albedo": "",
+      "detail_normal": "",
+      "detail_scale": 1.0,
+      "has_uv_animation": false,
+      "uv_pan_speed": [
+        0.0,
+        0.0
+      ],
+      "normal2_pan_speed": [
+        0.0,
+        0.0
+      ],
+      "normal2_uv_scale": [
+        1.0,
+        1.0
+      ],
+      "has_depth_intersection": false,
+      "intersection_distance": 0.5,
+      "flipbook_grid": [],
+      "flipbook_fps": 12.0,
+      "needs_shader_graph": true,
+      "udim_mode": "",
+      "udim_tiles": [],
+      "textures": [
+        "Procedural_Mud_with_water_Albedo.png",
+        "Procedural_Mud_with_water_Normal.png",
+        "Procedural_Mud_with_water_Height.png",
+        "Procedural_Mud_with_water_Occlusion.png",
+        "Procedural_Mud_with_water_MetallicSmoothness.png"
+      ],
+      "layers": []
+    }
+  ],
+  "files": [
+    "Procedural_Mud_with_water_Albedo.png",
+    "Procedural_Mud_with_water_Normal.png",
+    "Procedural_Mud_with_water_Height.png",
+    "Procedural_Mud_with_water_Occlusion.png",
+    "Procedural_Mud_with_water_MetallicSmoothness.png",
+    "Sphere.fbx"
+  ],
+  "unity_packing": {
+    "R": "Metallic",
+    "G": "AO",
+    "B": "0",
+    "A": "1-Roughness"
+  },
+  "mask_packing": {
+    "R": "Mask1",
+    "G": "Mask2",
+    "B": "Mask3",
+    "A": "Opacity"
+  },
+  "warnings": [],
+  "errors": []
+}

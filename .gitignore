@@ -1,0 +1,23 @@
+# Python / Blender addon cache & backups
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+*.blend@
+
+# Unity metadata & local caches (keep UnityTool/ clean without .meta noise unless desired)
+*.meta
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+.vs/
+*.csproj
+*.sln
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
