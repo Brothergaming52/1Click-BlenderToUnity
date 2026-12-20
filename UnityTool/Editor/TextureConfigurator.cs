@@ -88,13 +88,13 @@ namespace OneClick
                 new[]{ "_displacement", "_height", "_disp", "_bump", "_hgt" },
                 TextureImporterType.Default,
                 srgb: false,
-                TextureImporterFormat.BC4),
+                TextureImporterFormat.DXT1), // BC1: same 4 bpp as BC4, preserves .g for URP Lit ParallaxMapping and .r for LayeredLit
 
             new TexConfig(
                 new[]{ "_ambient_occlusion", "_ambientocc", "_occlusion", "_occ", "_ao" },
                 TextureImporterType.Default,
                 srgb: false,
-                TextureImporterFormat.BC4),
+                TextureImporterFormat.DXT1), // BC1: same 4 bpp as BC4, preserves .g for URP Lit & OneClickLayeredLit SampleOcclusion
 
             new TexConfig(
                 new[]{ "_roughness", "_rough", "_rgh" },
